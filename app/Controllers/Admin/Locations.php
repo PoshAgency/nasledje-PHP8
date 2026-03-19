@@ -8,6 +8,8 @@ use CodeIgniter\I18n\Time;
 
 class Locations extends Admincontroller
 {
+    protected $model;
+    protected $learn;
 	use ResponseTrait;
 
 	public function __construct() {

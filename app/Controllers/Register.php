@@ -21,6 +21,7 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Register extends Frontcontroller
 {
+    protected $model;
 	use ResponseTrait;
 
 	public function __construct() {

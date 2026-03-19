@@ -46,6 +46,12 @@ abstract class BaseController extends Controller
      * The creation of dynamic property is deprecated in PHP 8.2.
      */
     // protected $session;
+    protected $email_model;
+    protected $settings;
+    protected $user;
+    protected $footer_blog;
+    protected $menu;
+    protected $footer;
 
     /**
      * @return void

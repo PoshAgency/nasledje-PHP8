@@ -8,6 +8,7 @@ use CodeIgniter\I18n\Time;
 
 class Notifications extends Admincontroller
 {
+    protected $model;
 	use ResponseTrait;
 
 	public function __construct() {

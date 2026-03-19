@@ -7,6 +7,7 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Usertypes extends Admincontroller
 {
+    protected $model;
 	use ResponseTrait;
 
 	public function __construct() {

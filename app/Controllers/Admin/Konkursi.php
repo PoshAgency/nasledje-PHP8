@@ -12,6 +12,8 @@ use CodeIgniter\I18n\Time;
 
 class Konkursi extends Admincontroller
 {
+    protected $model;
+    protected $learn;
 	use ResponseTrait;
 
 	public function __construct() {

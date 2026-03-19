@@ -10,6 +10,9 @@ use Google_Client;
 
 class Login extends Frontcontroller
 {
+    protected $model;
+    protected $user;
+    protected $settings;
 	use ResponseTrait;
 
 	public function __construct() {

@@ -7,6 +7,7 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class HelpCenter extends Frontcontroller
 {
+    protected $model;
 	use ResponseTrait;
 
 	public function __construct() {

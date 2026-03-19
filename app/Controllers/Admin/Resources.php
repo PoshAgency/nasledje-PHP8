@@ -9,6 +9,7 @@ use CodeIgniter\I18n\Time;
 
 class Resources extends Admincontroller
 {
+    protected $model;
 	use ResponseTrait;
 
 	public function __construct() {

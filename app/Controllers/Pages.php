@@ -10,6 +10,8 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Pages extends Frontcontroller
 {
+    protected $model;
+    protected $controller;
 	use ResponseTrait;
 
 	public function __construct() {

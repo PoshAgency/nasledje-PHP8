@@ -7,6 +7,7 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Videos extends Frontcontroller
 {
+    protected $model;
 	use ResponseTrait;
 
 	public function __construct() {

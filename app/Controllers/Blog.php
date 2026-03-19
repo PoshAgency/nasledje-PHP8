@@ -8,6 +8,8 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Blog extends Frontcontroller
 {
+    protected $model;
+    protected $controller;
 	use ResponseTrait;
 
 	public function __construct() {

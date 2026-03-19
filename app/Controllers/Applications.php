@@ -8,6 +8,7 @@ use CodeIgniter\I18n\Time;
 
 class Applications extends Frontcontroller
 {
+    protected $model;
 	use ResponseTrait;
 
 	public function __construct() {

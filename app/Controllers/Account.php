@@ -16,6 +16,7 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Account extends Frontcontroller
 {
+    protected $model;
 	use ResponseTrait;
 
 	public function __construct() {

@@ -7,6 +7,12 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Exercises extends Admincontroller
 {
+    protected $model;
+    protected $machines;
+    protected $difficulty;
+    protected $languages;
+    protected $body_parts;
+    protected $all_teachers;
 	use ResponseTrait;
 
 	public function __construct() {

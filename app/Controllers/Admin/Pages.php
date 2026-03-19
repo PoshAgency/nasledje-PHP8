@@ -9,6 +9,8 @@ use App\Models\PagesModel;
 
 class Pages extends Admincontroller
 {
+    protected $model;
+    protected $learn;
 	use ResponseTrait;
 
 	public function __construct() {

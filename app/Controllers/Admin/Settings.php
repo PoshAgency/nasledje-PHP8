@@ -7,6 +7,8 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Settings extends Admincontroller
 {
+    protected $model;
+    protected $learn;
 	use ResponseTrait;
 
 	public function __construct() {

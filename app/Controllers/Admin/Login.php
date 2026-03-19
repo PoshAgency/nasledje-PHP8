@@ -8,6 +8,8 @@ use CodeIgniter\HTTP\RequestInterface;
 
 class Login extends Admincontroller
 {
+    protected $model;
+    protected $settings;
 	use ResponseTrait;
 
 	public function __construct() {
