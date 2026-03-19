@@ -1,0 +1,526 @@
+@font-face {
+    font-family: 'Graphik';
+    src: url('fonts/Graphik-Light.eot');
+    src: url('fonts/Graphik-Light.eot?#iefix') format('embedded-opentype'),
+         url('fonts/Graphik-Light.woff2') format('woff2'),
+         url('fonts/Graphik-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Graphik';
+    src: url('fonts/Graphik-Regular.eot');
+    src: url('fonts/Graphik-Regular.eot?#iefix') format('embedded-opentype'),
+         url('fonts/Graphik-Regular.woff2') format('woff2'),
+         url('fonts/Graphik-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Graphik';
+    src: url('fonts/Graphik-Medium.eot');
+    src: url('fonts/Graphik-Medium.eot?#iefix') format('embedded-opentype'),
+         url('fonts/Graphik-Medium.woff2') format('woff2'),
+         url('fonts/Graphik-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Graphik';
+    src: url('fonts/Graphik-Semibold.eot');
+    src: url('fonts/Graphik-Semibold.eot?#iefix') format('embedded-opentype'),
+         url('fonts/Graphik-Semibold.woff2') format('woff2'),
+         url('fonts/Graphik-Semibold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Graphik';
+    src: url('fonts/Graphik-Bold.eot');
+    src: url('fonts/Graphik-Bold.eot?#iefix') format('embedded-opentype'),
+         url('fonts/Graphik-Bold.woff2') format('woff2'),
+         url('fonts/Graphik-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Arquitecta */
+@font-face {
+    font-family: 'Arquitecta';
+    src: url('fonts/ArquitectaMedium.eot');
+    src: url('fonts/ArquitectaMedium.eot?#iefix') format('embedded-opentype'),
+         url('fonts/ArquitectaMedium.woff2') format('woff2'),
+         url('fonts/ArquitectaMedium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Arquitecta';
+    src: url('fonts/ArquitectaBlack.eot');
+    src: url('fonts/ArquitectaBlack.eot?#iefix') format('embedded-opentype'),
+         url('fonts/ArquitectaBlack.woff2') format('woff2'),
+         url('fonts/ArquitectaBlack.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* FOR LOADER ON BUTTONS - ajax */
+.bg--loading {
+	background-color: rgba(255,255,255, 0.05) !important;
+	transition: none !important;
+	opacity: 0.5;
+    position: relative;
+}
+.bg--loading::after {
+		content: '';
+		display: block;
+		width: 44px;
+		height: 44px;
+		position: absolute;
+		left: 50%;
+		top: 50%;
+		margin-left: -12px;
+		margin-top: -12px;
+		border-radius: 50%;
+		border: 5px solid #000;
+		border-top-color: transparent;
+		-webkit-animation: spin 1s infinite linear;
+		-moz-animation: spin 1s infinite linear;
+		-o-animation: spin 1s infinite linear;
+		animation: spin 1s infinite linear;
+}
+body button.btn.btn--loading,
+body a.btn.btn--loading,
+body .btn--loading,
+body button.btn.btn--loading:hover,
+body a.btn.btn--loading:hover,
+body .btn--loading:hover {
+		color: rgba(0,0,0,0) !important;
+		transition: none !important;
+		position: relative;
+}
+body .btn-border.white-bg.btn--loading::after {
+    border: 3px solid #000;
+    border-top-color: transparent;
+    color: rgba(0,0,0,0) !important;
+}
+body .btn-border.white-bg.btn--loading:hover::after {
+    border: 3px solid #fff;
+    border-top-color: transparent;
+    color: rgba(0,0,0,0) !important;
+}
+body .btn--loading::after {
+		content: '';
+		display: block;
+		width: 18px;
+		height: 18px;
+		position: absolute;
+		left: 50%;
+		top: 50%;
+		margin-left: -12px;
+		margin-top: -12px;
+		border-radius: 50%;
+		border: 3px solid #fff;
+		border-top-color: transparent;
+		-webkit-animation: spin 1s infinite linear;
+		-moz-animation: spin 1s infinite linear;
+		-o-animation: spin 1s infinite linear;
+		animation: spin 1s infinite linear;
+}
+@-webkit-keyframes spin{
+		0%{-webkit-transform:rotate(0deg);-moz-transform:rotate(0deg);-ms-transform:rotate(0deg);-o-transform:rotate(0deg);transform:rotate(0deg)}
+		100%{-webkit-transform:rotate(360deg);-moz-transform:rotate(360deg);-ms-transform:rotate(360deg);-o-transform:rotate(360deg);transform:rotate(360deg)}
+}
+@-moz-keyframes spin{
+		0%{-webkit-transform:rotate(0deg);-moz-transform:rotate(0deg);-ms-transform:rotate(0deg);-o-transform:rotate(0deg);transform:rotate(0deg)}
+		100%{-webkit-transform:rotate(360deg);-moz-transform:rotate(360deg);-ms-transform:rotate(360deg);-o-transform:rotate(360deg);transform:rotate(360deg)}
+}
+@-ms-keyframes spin{
+		0%{-webkit-transform:rotate(0deg);-moz-transform:rotate(0deg);-ms-transform:rotate(0deg);-o-transform:rotate(0deg);transform:rotate(0deg)}
+		100%{-webkit-transform:rotate(360deg);-moz-transform:rotate(360deg);-ms-transform:rotate(360deg);-o-transform:rotate(360deg);transform:rotate(360deg)}
+}
+@keyframes spin{
+		0%{-webkit-transform:rotate(0deg);-moz-transform:rotate(0deg);-ms-transform:rotate(0deg);-o-transform:rotate(0deg);transform:rotate(0deg)}
+		100%{-webkit-transform:rotate(360deg);-moz-transform:rotate(360deg);-ms-transform:rotate(360deg);-o-transform:rotate(360deg);transform:rotate(360deg)}
+}
+.spin {
+    animation: spin 1s infinite linear;
+}
+/* LOADING IMAGE ANIMATION */
+.img--loading{
+    position: relative;
+    background-color: rgb(244, 244, 244);
+    z-index: 44;
+    overflow: hidden;
+    max-width: 210px;
+    max-height: 120px;
+    width: 210px;
+    height: 120px;
+}
+.img--loading::before {
+	content: "Generating Thumbnail";
+	position: absolute;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	z-index: 45;
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 14px;
+	color: #777;
+}
+
+@keyframes loading {
+    0%{
+        left: -45%;
+    }
+    100%{
+        left: 100%;
+    }
+}
+
+.msg-popup {
+	position: fixed;
+	bottom: 0px;
+	left: 40px;
+	width: 100%;
+	max-width: 38vw;
+	z-index: 111111111111;
+	padding: 20px;
+	color: #000;
+	background: #000;
+	border-radius: 10px;
+	box-shadow: 0px 0px 50px rgba(51, 51, 51, 0.1);
+	line-height: 1.4;
+	transition: all 0.5s cubic-bezier(.13,.56,.38,.89) 0s;
+	opacity: 0;
+	pointer-events: none;
+	visibility: hidden;
+	transform: none;
+	margin-left: 0;
+	top: auto !important;
+}
+.msg-popup.center,
+body.login .msg-popup {
+    margin-left: 0 !important;
+}
+.msg-popup.danger p { color: #fff }
+.msg-popup.warning p { color: #fff; }
+.msg-popup.info p { color: #fff; }
+.msg-popup.success p { color: #fff; }
+.close_popup {
+	position: absolute;
+	top: 32px;
+	right: 25px;
+	padding: 0;
+	line-height: 1;
+	font-size: 25px;
+	font-weight: 700;
+	cursor: pointer;
+}
+.close_popup:hover {
+    filter: invert(1);
+}
+.msg-popup.showw {
+    pointer-events: auto;
+    visibility: visible;
+    bottom: 40px;
+    opacity: 1;
+}
+.msg-popup p {
+	color: #fff;
+	text-align: left;
+	margin: 0;
+	font-size: 16px;
+	font-weight: 400;
+    display: flex;
+}
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, main, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: 'Graphik', sans-serif;
+    vertical-align: baseline;
+    box-sizing: border-box;
+    letter-spacing: 0.05em;
+}
+button {
+    font-family: 'Graphik', sans-serif;
+    border: none;
+    cursor: pointer;
+}
+input, textarea, select {
+    display: block;
+    font-family: 'Graphik', sans-serif;
+    box-sizing: border-box;
+    letter-spacing: 0.05em;
+}
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol, ul {
+  list-style: none;
+}
+blockquote, q {
+  quotes: none;
+}
+a {
+    color: #000;
+    text-decoration: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: '';
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+th {
+    color: #fff;
+}
+th, td {
+    padding: 13px;
+}
+td {
+    border: 2px solid #D4D8DD;
+    background: #fff;
+}
+.error > [type="checkbox"]:not(:checked) + label {
+color: #d71a1a;
+}
+.error > [type="checkbox"]:not(:checked) + label::before {
+	border: 1px solid #d71a1a;
+}
+/* CHECKBOX */
+[type="checkbox"]:not(:checked),
+[type="checkbox"]:checked {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+[type="checkbox"]:not(:checked) + label,
+[type="checkbox"]:checked + label {
+    cursor: pointer;
+    font-family: 'Graphik';
+    font-size: 16px;
+    padding-left: 45px;
+    position: relative;
+    user-select: none;
+}
+[type="checkbox"]:not(:checked) + label::before, [type="checkbox"]:checked + label::before {
+	background: none repeat scroll 0 0 #fff;
+	border: 1px solid #e5e5e5;
+	border-radius: 0px;
+	content: "";
+	height: 20px;
+	left: 0;
+	position: absolute;
+	top: -4px;
+	width: 20px;
+}
+[type="checkbox"]:not(:checked) + label::after, [type="checkbox"]:checked + label::after {
+	background: none repeat scroll 0 0 #000;
+	content: "";
+	font-size: 16px;
+	height: 20px;
+	left: 1px;
+	margin-top: 0px;
+	position: absolute;
+	top: -3px;
+	transition: all 0.2s ease 0s;
+	width: 20px;
+	border-radius: 0px;
+}
+[type="checkbox"]:not(:checked) + label:after {
+  opacity: 0;
+  transform: scale(0);
+}
+[type="checkbox"]:checked + label:after {
+  opacity: 1;
+  transform: scale(1);
+}
+[type="checkbox"]:disabled:not(:checked) + label:before,
+[type="checkbox"]:disabled:checked + label:before {
+  box-shadow: none;
+  border-color: #bbb;
+  background-color: #ddd;
+}
+[type="checkbox"]:disabled:checked + label:after {
+  color: #999;
+}
+[type="checkbox"]:disabled + label {
+  color: #aaa;
+}
+[type="checkbox"]:checked + label::before {
+    border: none !important;
+}
+
+/* RADIO*/
+[type="radio"]:not(:checked),
+[type="radio"]:checked {
+    position: absolute;
+    left: -9999px;
+  }
+[type="radio"]:not(:checked) + label,
+[type="radio"]:checked + label {
+    cursor: pointer;
+    font-family: 'Graphik';
+    font-size: 16px;
+    padding-left: 45px;
+    position: relative;
+    user-select: none;
+}
+.btn [type="radio"]:not(:checked) + label::before,
+.btn [type="radio"] + label::before {
+	top: 4px !important;
+	height: 10px !important;
+	width: 10px !important;
+	left: 5px !important;
+}
+.btn [type="radio"]:not(:checked) + label::after,
+.btn [type="radio"] + label::after {
+	top: 7px !important;
+    left: 8px !important;
+}
+[type="radio"]:not(:checked) + label:before, [type="radio"]:checked + label:before {
+	background: none repeat scroll 0 0 #fff;
+	border: 1px solid #e5e5e5;
+	border-radius: 0px;
+	content: "";
+	height: 20px;
+	left: 0;
+	position: absolute;
+	top: -4px;
+	width: 20px;
+}
+[type="radio"]:not(:checked) + label:after, [type="radio"]:checked + label:after {
+    background: none repeat scroll 0 0 #000;
+    content: "";
+    font-size: 16px;
+    height: 22px;
+    left: 0px;
+    margin-top: 0px;
+    position: absolute;
+    top: -4px;
+    transition: all 0.2s ease 0s;
+    width: 22px;
+    border-radius: 0px;
+}
+[type="radio"]:not(:checked) + label:after {
+  opacity: 0;
+  transform: scale(0);
+}
+[type="radio"]:checked + label:after {
+  opacity: 1;
+  transform: scale(1);
+}
+[type="radio"]:disabled:not(:checked) + label:before,
+[type="radio"]:disabled:checked + label:before {
+  box-shadow: none;
+  border-color: #bbb;
+  background-color: #ddd;
+}
+[type="radio"]:disabled:checked + label:after {
+  color: #999;
+}
+[type="radio"]:disabled + label {
+  color: #aaa;
+}
+
+/* radio RTL */
+.rtl [type="radio"]:not(:checked) + label::before, .rtl [type="radio"]:checked + label::before {
+	left: auto;
+	right: 0;
+	background: none repeat scroll 0 0 #fff;
+	border: 1px solid #E5E5E5;
+	border-radius: 50%;
+	content: "";
+	height: 30px;
+	position: absolute;
+	top: 50%;
+	width: 30px;
+    transform: translateY(-50%);
+}
+.rtl [type="radio"]:not(:checked) + label::after, .rtl [type="radio"]:checked + label::after {
+    background: none repeat scroll 0 0 #000000;
+    content: "";
+    font-size: 14px;
+    height: 10px;
+    width: 10px;
+    left: auto;
+    margin-top: 0px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: all 0.2s ease 0s;
+    right: 11px;
+    border-radius: 50%;
+}
+.rtl [type="radio"]:not(:checked) + label, .rtl [type="radio"]:checked + label {
+	padding-left: 0px;
+}
+.f-18 [type="radio"]:not(:checked) + label, .f-18 [type="radio"]:checked + label {
+	font-size: 18px;
+}
+/* SMALL CHECKBOX */
+.small-checkbox [type="checkbox"]:not(:checked) + label,
+.small-checkbox [type="checkbox"]:checked + label {
+    cursor: pointer;
+    font-family: 'Graphik';
+    font-size: 12px;
+    padding-left: 22px;
+    position: relative;
+    user-select: none;
+}
+.small-checkbox [type="checkbox"]:not(:checked) + label::before, .small-checkbox [type="checkbox"]:checked + label::before {
+	background: none repeat scroll 0 0 #fff;
+	border: 1px solid #e5e5e5;
+	border-radius: 4px;
+	content: "";
+	height: 14px;
+	left: 0;
+	position: absolute;
+	top: -3px;
+	width: 14px;
+}
+.small-checkbox [type="checkbox"]:not(:checked) + label::after, .small-checkbox [type="checkbox"]:checked + label::after {
+	background: none repeat scroll 0 0 #000;
+	content: "";
+	font-size: 16px;
+	height: 14px;
+	left: 1px;
+	margin-top: 0px;
+	position: absolute;
+	top: -2px;
+	transition: all 0.2s ease 0s;
+	width: 14px;
+	border-radius: 4px;
+}

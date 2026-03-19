@@ -1,0 +1,52 @@
+RewriteEngine on
+#RewriteRule ^server-status - [L,NC]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?/$1 [NC,L,QSA]
+
+AddDefaultCharset UTF-8
+
+Options -Indexes
+
+<Files ~ "\.tpl$">
+Order allow,deny
+Deny from all
+</Files>
+
+<IfModule mod_headers.c>
+        <FilesMatch "\.(js|xml|html|gz|woff|woff2)$">
+			Header append Vary: Accept-Encoding
+        </FilesMatch>
+</IfModule>
+<IfModule mod_headers.c>
+         Header set Connection keep-alive
+</IfModule>
+<FilesMatch "\.(ico|pdf|flv|docx|ppt|swf|mp3)$">
+        Header set Cache-Control "max-age=7200, public"
+</FilesMatch>
+<FilesMatch "\.(jpg|jpeg|png|gif|js)$">
+        Header set Cache-Control "max-age=1800, public"
+</FilesMatch>
+<FilesMatch "\.(css)$">
+        Header set Cache-Control "max-age=600, public"
+</FilesMatch>
+<FilesMatch "\.(woff)$">
+        Header set Cache-Control "max-age=7200, public"
+</FilesMatch>
+<FilesMatch "\.(css|ico|jpg|jpeg|png|gif|woff|woff2|eot|svg|ttf)$">
+		Header set Access-Control-Allow-Origin "*"
+</FilesMatch>
+<IfModule mod_deflate.c>
+        AddOutputFilterByType DEFLATE text/text text/html text/plain text/xml text/css application/x-javascript application/javascript text/javascript
+</IfModule>
+
+# supress php errors
+#php_flag display_startup_errors on
+#php_flag display_errors on
+#php_flag html_errors on
+
+#RewriteEngine On
+#RewriteCond %{HTTPS} off
+#RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+

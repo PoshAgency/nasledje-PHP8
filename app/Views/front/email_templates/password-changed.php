@@ -1,0 +1,34 @@
+<meta charset="UTF-8">
+<title></title>
+<body style="background: #F8F8F8">
+<table style="width: 100%;font-family: Helvetica" bgcolor="#F8F8F8" border="0" cellpadding="0" cellspacing="0">
+    <tr>
+        <td>
+            <table style="width: 600px;margin: 0 auto 100px" border="0" cellpadding="0" cellspacing="0">
+                <tr>
+                    <td colspan="2" style="padding: 40px 0; text-align: center">
+                        <img src="https://www.lagreeod.com/images/email-logo.png" alt="" class="img-fluid" width="250" />
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan=2>
+                        <table style="width: 100%" bgcolor="#FFFFFF" border="0" cellpadding="0" cellspacing="0">
+                            <tr>
+                                <td style="padding: 100px 100px 40px;text-align: center">
+                                    <h1 style="font-size: 24px;font-weight: bold;margin-bottom: 30px;">Password Changed</h1>
+                                    <p style="margin-bottom: 60px; font-size: 16px;line-height: 28px">If you did not changed password, please contact us at <a href="mailto:info@lagreefitness.com" style="color: #871c1e">info@lagreefitness.com</a></p>
+                                    <p style="width: 500px; border-bottom: 1px solid #E5E5E5; margin: 60px auto 40px"></p>
+                                    <p style="font-size: 12px;color: #969696;line-height: 20px">If you did not request a password reset, you can safely ignore this email.<br>Only a person with access to your email address can reset your account password.</p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding: 40px 0;font-size: 11px;color: #888;line-height: 1;vertical-align: top">This is an automated email. Please do not reply directly to this email.<br><br>Digitalizovano Nasledje.</td>
+                    
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
